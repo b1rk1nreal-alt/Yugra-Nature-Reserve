@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заповедник Югры — Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Адаптивная навигация -->
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-taiga sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌲 Заповедник Югры</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="zhizn.html">Животные</a></li>
+                    <li class="nav-item"><a class="nav-link" href="flora.html">Флора</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kpp.html">Как помочь природе</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="form.html">Обратная связь</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Компонент 1: Карусель -->
+        <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="taiga.jpg" class="d-block w-100" alt="Тайга Югры">
+                    <div class="carousel-caption">
+                        <h1 class="display-5 fw-bold">Первозданная природа Югры</h1>
+                        <p class="lead">Уникальные таёжные леса, великие реки Обь и Иртыш, редкие обитатели Севера.</p>
+                        <a href="zhizn.html" class="btn btn-success btn-lg">Познакомиться с фауной</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="kedra4.png" class="d-block w-100" alt="Кедровый лес">
+                    <div class="carousel-caption">
+                        <h2 class="display-5 fw-bold">Богатство сибирской тайги</h2>
+                        <p class="lead">Сохраним хрупкую экосистему Ханты-Мансийского автономного округа вместе.</p>
+                        <a href="kpp.html" class="btn btn-warning btn-lg">Как помочь природе</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- О регионе -->
+        <section class="container my-5">
+            <h2 class="section-title mb-4">О заповедном крае</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-md-7">
+                    <p class="fs-5">Ханты-Мансийский автономный округ — Югра расположен в самом сердце Западно-Сибирской равнины. Более половины территории края покрыто густой тайгой, а остальную часть занимают уникальные водно-болотные угодья и поймы великих северных рек.</p>
+                    <p>На территории округа созданы крупные заповедники («Малая Сосьва», «Юганский») и природные парки («Нумто», «Кондинские озёра», «Самаровский чугас»), где под охраной государства находятся редкие виды животных и растений.</p>
+                </div>
+                <div class="col-md-5">
+                    <div class="card bg-success text-white p-4 rounded-4 shadow">
+                        <h4>Югра в цифрах</h4>
+                        <ul class="list-unstyled mb-0 mt-2">
+                            <li class="mb-2">🐾 <strong>~60 видов</strong> млекопитающих</li>
+                            <li class="mb-2">🦅 <strong>Более 250 видов</strong> птиц</li>
+                            <li class="mb-2">🐟 <strong>Около 40 видов</strong> рыб</li>
+                            <li>🌲 <strong>29 млн гектаров</strong> лесного фонда</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Компонент 2: Таблица заповедников -->
+        <section class="container my-5">
+            <h3 class="section-title mb-3">Главные заповедники и парки округа</h3>
+            <div class="table-responsive">
+                <table class="table table-hover table-bordered bg-white shadow-sm">
+                    <thead class="table-success">
+                        <tr>
+                            <th>Название</th>
+                            <th>Год основания</th>
+                            <th>Площадь (га)</th>
+                            <th>Главные охраняемые объекты</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Заповедник «Малая Сосьва»</strong></td>
+                            <td>1976</td>
+                            <td>225 562</td>
+                            <td>Западносибирский речной бобр, дикий северный олень, стерх</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Юганский заповедник</strong></td>
+                            <td>1982</td>
+                            <td>648 636</td>
+                            <td>Бурый медведь, соболь, росомаха, орлан-белохвост</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Природный парк «Нумто»</strong></td>
+                            <td>1997</td>
+                            <td>721 792</td>
+                            <td>Озеро Нумто, лесной северный олень, редкие виды куликов</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Паспорт сайта (обязательный пункт по ТЗ) -->
+        <section class="container my-5">
+            <div class="card border-success shadow-sm">
+                <div class="card-header bg-success text-white fw-bold">
+                    📋 Паспорт проекта (Отчёт для заказчика)
+                </div>
+                <div class="card-body">
+                    <p class="mb-1"><strong>Название сайта:</strong> «Заповедник Югры»</p>
+                    <p class="mb-1"><strong>Тематика:</strong> Экология, флора, фауна и охрана природы ХМАО — Югры.</p>
+                    <p class="mb-1"><strong>Структура:</strong> 5 связанных страниц (<code>index.html</code>, <code>zhizn.html</code>, <code>flora.html</code>, <code>kpp.html</code>, <code>form.html</code>).</p>
+                    <p class="mb-0"><strong>Использованные компоненты Bootstrap 5:</strong> Адаптивный Navbar (с бургер-меню), Carousel (слайдер), Cards (карточки), Table (таблица), Accordion (аккордеон), Form (форма обратной связи), Badges и Buttons.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-1">© 2026 «Заповедник Югры». Учебный проект веб-студии для МАОУ ДО «Технополис».</p>
+            <small class="text-white-50">Берегите природу родного края!</small>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

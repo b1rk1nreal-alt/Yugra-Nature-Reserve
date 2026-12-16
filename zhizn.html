@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Животные — Заповедник Югры</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-taiga sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌲 Заповедник Югры</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="zhizn.html">Животные</a></li>
+                    <li class="nav-item"><a class="nav-link" href="flora.html">Флора</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kpp.html">Как помочь природе</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="form.html">Обратная связь</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="section-title mb-3">Млекопитающие Югры</h1>
+        <p class="lead text-muted mb-5">Животный мир ХМАО — Югры сочетает таёжные, тундровые и лесостепные виды: здесь обитает около 60 видов млекопитающих, более 250 видов птиц и около 40 видов рыб.</p>
+
+        <!-- Крупные звери -->
+        <h3 class="mb-4 text-success">Крупные звери</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="medved.png" class="card-img-top custom-img p-2" alt="Бурый медведь">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Бурый медведь</h5>
+                        <p class="card-text">Главный хищник региона, до 90% летнего рациона которого составляют ягоды, орехи и трава.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="losi.png" class="card-img-top custom-img p-2" alt="Лось">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Лось</h5>
+                        <p class="card-text">Обитает в заболоченных лесах и поймах рек, легко переносит глубокий снег благодаря длинным ногам.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="dso.png" class="card-img-top custom-img p-2" alt="Дикий северный олень">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Красная книга Югры</span>
+                        <h5 class="card-title fw-bold">Дикий северный олень</h5>
+                        <p class="card-text">Лесной подвид встречается в малонарушенных сосновых борах и на верховых болотах.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="volk.png" class="card-img-top custom-img p-2" alt="Волк">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Волк</h5>
+                        <p class="card-text">Санитар тайги, играет ключевую роль в регулировании численности копытных животных региона.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Пушистые и средние звери -->
+        <h3 class="mb-4 text-success">Пушные и средние звери</h3>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="sobolb.png" class="card-img-top custom-img p-2" alt="Соболь">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Соболь</h5>
+                        <p class="card-text">Ценный таёжный хищник семейства куньих, обитающий в кедрово-еловых лесах.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="rosomaha.png" class="card-img-top custom-img p-2" alt="Росомаха">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Росомаха</h5>
+                        <p class="card-text">Сильный и скрытный зверь, способный проходить десятки километров по глубокому снегу в поисках добычи.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="ris.png" class="card-img-top custom-img p-2" alt="Рысь">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Рысь</h5>
+                        <p class="card-text">Встречается в глухой тайге, иногда заходит на окраины населённых пунктов в поисках пищи.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 animal-card shadow-sm">
+                    <img src="zsrb.png" class="card-img-top custom-img p-2" alt="Речной бобр">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Под охраной</span>
+                        <h5 class="card-title fw-bold">Западносибирский речной бобр</h5>
+                        <p class="card-text">Редкий аборигенный подвид, находящийся под особой охраной в заповеднике «Малая Сосьва».</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 «Заповедник Югры» | <a href="index.html" class="text-white">На главную</a></p>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>

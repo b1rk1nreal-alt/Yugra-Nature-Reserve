@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь — Заповедник Югры</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-taiga sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌲 Заповедник Югры</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="zhizn.html">Животные</a></li>
+                    <li class="nav-item"><a class="nav-link" href="flora.html">Флора</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kpp.html">Как помочь природе</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="form.html">Обратная связь</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="section-title mb-4">Контакты и обратная связь</h1>
+
+        <div class="row g-5">
+            <!-- Форма обратной связи -->
+            <div class="col-md-7">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h4 class="mb-3">Напишите нам</h4>
+                    <form onsubmit="alert('Спасибо! Ваше сообщение отправлено в дирекцию заповедника.'); return false;">
+                        <div class="mb-3">
+                            <label for="userName" class="form-label">Ваше имя</label>
+                            <input type="text" class="form-control" id="userName" placeholder="Иван Иванов" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="userEmail" class="form-label">Электронная почта</label>
+                            <input type="email" class="form-control" id="userEmail" placeholder="name@example.ru" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="topic" class="form-label">Тема обращения</label>
+                            <select class="form-select" id="topic">
+                                <option>Стать волонтёром</option>
+                                <option>Записаться на экскурсию</option>
+                                <option>Сообщить о нарушении в лесу</option>
+                                <option>Другой вопрос</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Сообщение</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Расскажите подробнее..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100 py-2 fw-bold">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Контакты -->
+            <div class="col-md-5">
+                <div class="card p-4 bg-light border-0 rounded-4 h-100">
+                    <h4 class="mb-3 text-success">Наши контакты</h4>
+                    <p><strong>📍 Адрес:</strong> 628011, ХМАО — Югра, г. Ханты-Мансийск, ул. Лесная, д. 15</p>
+                    <p><strong>📞 Телефон:</strong> +7 (3467) 33-00-00</p>
+                    <p><strong>✉️ Email:</strong> info@ugra-nature.ru</p>
+                    <p><strong>🕒 Режим работы:</strong> Пн–Пт с 09:00 до 18:00</p>
+                    <hr>
+                    <p class="text-muted small">При обнаружении лесного пожара немедленно звоните по единому номеру лесной охраны: <strong>8-800-100-94-00</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 «Заповедник Югры» | <a href="index.html" class="text-white">На главную</a></p>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
