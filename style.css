@@ -1,0 +1,62 @@
+/* Фирменная палитра и шрифты */
+:root {
+    --taiga-dark: #1b4332;
+    --taiga-main: #2d6a4f;
+    --taiga-light: #d8f3dc;
+    --accent-gold: #e9c46a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Фирменный цвет шапки и заголовков */
+.navbar-taiga {
+    background-color: var(--taiga-dark) !important;
+}
+
+.section-title {
+    color: var(--taiga-dark);
+    border-left: 5px solid var(--taiga-main);
+    padding-left: 15px;
+    font-weight: 700;
+}
+
+/* Скругление картинок и эффект наведения на карточки */
+.custom-img {
+    border-radius: 15px;
+    object-fit: cover;
+    height: 220px;
+}
+
+.animal-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.animal-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(27, 67, 50, 0.15);
+}
+
+/* Карусель на главной */
+.hero-carousel img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.75);
+}
+
+footer {
+    background-color: var(--taiga-dark);
+    color: #ffffff;
+}
